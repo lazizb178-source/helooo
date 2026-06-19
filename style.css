@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: space-between;
+}
+
+.ktt {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.chb {
+    max-width: 450px;
+    text-align: center;
+}
+
+
+
+.tks {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.rmm {
+    background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.rsm {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.onb {
+    width: 350px;
+    border-left: 1px solid #dbdbdb;
+    padding-left: 30px;
+}
+
+.oqq {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ttl {
+    font-size: 18px;
+    align-self: flex-start;
+    margin-bottom: 15px;
+}
+
+.ktk {
+    width: 100%;
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.knp {
+    width: 100%;
+    background: #4cb5f9;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.lnk {
+    color: #00376b;
+    font-size: 13px;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.fbk {
+    width: 100%;
+    background: none;
+    border: 1px solid #dbdbdb;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.yng {
+    width: 100%;
+    background: none;
+    border: 1px solid #4cb5f9;
+    color: #4cb5f9;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mtt {
+    margin-top: 30px;
+    color: #737373;
+    font-size: 13px;
+}
+
+.pst {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    font-size: 11px;
+}
+
+.pst a {
+    color: #737373;
+    text-decoration: none;
+}
